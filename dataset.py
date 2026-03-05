@@ -23,7 +23,7 @@ def load_and_process_brown_corpus(min_freq=5):
     # Download the Brown corpus if not already present
     try:
         nltk.data.find('corpora/brown')
-    except nltk.downloader.DownloadError:
+    except LookupError:
         nltk.download('brown')
 
     # 1. Load words and preprocess
